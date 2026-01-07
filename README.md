@@ -7,7 +7,7 @@ I'm over 20. I ask that you are over 18. By sending me a DM, I agree that you ar
 
 I love Harry Potter, good omens, sherlock holmes (BBC), Sally face, Metal family, spiderverse, and much more! and would like to make friends with people who share the love for these fandoms with me!
 
-hardcore shipper and oc creator, i have ocs for everything, LGBTQ+ ship enjoyer, fight me for it.
+hardcore shipper, rper and oc creator, i have ocs for everything, LGBTQ+ ship enjoyer, fight me for it.
 will not tolerate rascism, homophobia, transphobia or any sort of harmful people/comments, the world could use a little more kindness.
 
 ![f08049348dcbc4dd1b7880097872d94a](https://github.com/user-attachments/assets/ab93db14-311c-4707-91cd-71aa1a567b74)
